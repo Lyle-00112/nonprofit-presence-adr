@@ -1,0 +1,17 @@
+{
+  "name": "nonprofit-presence-adr",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node src/presence_service.ts",
+    "test": "node --test test/presence_decision.test.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.6.0"
+  }
+}

@@ -1,0 +1,19 @@
+# nonprofit-presence-adr
+
+> A typed TypeScript ADR example for nonprofit workspace presence and realtime reporting.
+
+## What this repository proves
+
+User outcome: Shows a typed nonprofit workflow that turns realtime presence into an explicit workspace status.
+Use case: nonprofit presence
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: typescript
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `infrai.realtime.presence.get`
+
+Infrai capabilities used: realtime.presence.get, realtime.token.issue, realtime.publish
+Runnable entry points: see README.md
+Verification sources: `test/presence_decision.test.ts`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
